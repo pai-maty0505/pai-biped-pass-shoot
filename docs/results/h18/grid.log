@@ -1,0 +1,13 @@
+back near {"出し手右・受け手左": "11/12", "出し手左・受け手右": "10/12"} {'goal': 3, 'pass_stable': 1}
+back far {"出し手右・受け手左": "9/12", "出し手左・受け手右": "10/12"} {'shot_running': 4, 'shot_no_double': 1, 'goal': 4, 'pass_reached': 1, 'shot_foot': 1}
+side near {"出し手右・受け手左": "12/12", "出し手左・受け手右": "12/12"} {}
+side far {"出し手右・受け手左": "11/12", "出し手左・受け手右": "9/12"} {'goal': 2, 'pass_reached': 1, 'shot_foot': 1, 'shot_running': 1, 'shot_no_double': 1, 'pass_stable': 2}
+front near {"出し手右・受け手左": "8/12", "出し手左・受け手右": "10/12"} {'shot_running': 3, 'pass_reached': 1, 'shot_foot': 1, 'goal': 2, 'shot_stable': 3, 'shot_no_double': 1}
+front far {"出し手右・受け手左": "11/12", "出し手左・受け手右": "10/12"} {'pass_reached': 2, 'shot_foot': 2, 'goal': 2, 'shot_running': 1, 'shot_stable': 1, 'pass_stable': 1}
+| パス | 近い 3〜5 m | 遠い 7〜10 m | 計 |
+|---|---|---|---|
+| 斜め後ろから | 21/24（右から 10/12・左から 11/12） | 19/24（右から 10/12・左から 9/12） | 40/48 |
+| 横から | 24/24（右から 12/12・左から 12/12） | 20/24（右から 9/12・左から 11/12） | 44/48 |
+| 斜め前から | 18/24（右から 10/12・左から 8/12） | 21/24（右から 10/12・左から 11/12） | 39/48 |
+
+全体 123/144（85 %）  失敗の判定 {'goal': 13, 'shot_running': 9, 'pass_reached': 5, 'shot_foot': 5, 'pass_stable': 4, 'shot_stable': 4, 'shot_no_double': 3}

@@ -1,0 +1,483 @@
+{
+ "results": [
+  {
+   "side": "right",
+   "roll_speed": 3.52,
+   "commit_t": 2.78,
+   "v_cmd": 1.37,
+   "e_lat_commit_cm": 9.8,
+   "ball_dist_commit": 6.49,
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 5.0,
+   "pre_v_min": 1.44,
+   "ball_speed_before": 0.48,
+   "others": [
+    "Shank_Right"
+   ],
+   "est_err_cm": 22.0,
+   "in_swing": 0.19,
+   "dist": 8.15,
+   "dir_deg": 0.5,
+   "post_tilt_deg": 8.9,
+   "post_yaw_deg": 7.9,
+   "double_ratio": 0.0033,
+   "double_max_s": 0.004,
+   "checks": {
+    "foot": false,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": false,
+   "scene": 0,
+   "seed": 5,
+   "b0": [
+    14.3,
+    -0.92
+   ],
+   "aim": [
+    6.42,
+    0.62
+   ],
+   "v_end": 0.44
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.5,
+   "commit_t": 1.8,
+   "v_cmd": 1.49,
+   "e_lat_commit_cm": 4.7,
+   "ball_dist_commit": 8.04,
+   "pred_err_mid_cm": [
+    -7.9,
+    2.7
+   ],
+   "pred_err_now_cm": [
+    0.0,
+    -0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 3.94,
+   "pre_v_min": 1.55,
+   "ball_speed_before": 1.26,
+   "others": [],
+   "est_err_cm": 30.2,
+   "in_swing": 0.35,
+   "dist": 14.79,
+   "dir_deg": 0.2,
+   "post_tilt_deg": 9.0,
+   "post_yaw_deg": 16.4,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": false,
+    "no_double": true
+   },
+   "ok": false,
+   "scene": 1,
+   "seed": 5,
+   "b0": [
+    11.66,
+    -2.98
+   ],
+   "aim": [
+    5.15,
+    -0.18
+   ],
+   "v_end": 1.2
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.63,
+   "commit_t": 2.24,
+   "v_cmd": 1.36,
+   "e_lat_commit_cm": 11.4,
+   "ball_dist_commit": 7.52,
+   "pred_err_mid_cm": [
+    -23.7,
+    -5.2
+   ],
+   "pred_err_now_cm": [
+    -0.1,
+    0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.5,
+   "pre_v_min": 1.37,
+   "ball_speed_before": 0.98,
+   "others": [],
+   "est_err_cm": 32.7,
+   "in_swing": 0.35,
+   "dist": 14.02,
+   "dir_deg": -1.4,
+   "post_tilt_deg": 8.6,
+   "post_yaw_deg": 5.7,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 2,
+   "seed": 5,
+   "b0": [
+    13.12,
+    2.73
+   ],
+   "aim": [
+    5.96,
+    -0.53
+   ],
+   "v_end": 1.12
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.51,
+   "commit_t": 2.78,
+   "v_cmd": 1.39,
+   "e_lat_commit_cm": -0.9,
+   "ball_dist_commit": 6.54,
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 5.0,
+   "pre_v_min": 1.44,
+   "ball_speed_before": 0.47,
+   "others": [],
+   "est_err_cm": 21.9,
+   "in_swing": 0.21,
+   "dist": 6.51,
+   "dir_deg": 13.9,
+   "post_tilt_deg": 10.0,
+   "post_yaw_deg": 9.0,
+   "double_ratio": 0.0037,
+   "double_max_s": 0.008,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": false,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": false,
+   "scene": 3,
+   "seed": 5,
+   "b0": [
+    14.42,
+    1.05
+   ],
+   "aim": [
+    6.53,
+    -0.22
+   ],
+   "v_end": 0.45
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.77,
+   "commit_t": 2.24,
+   "v_cmd": 1.41,
+   "e_lat_commit_cm": 6.4,
+   "ball_dist_commit": 8.15,
+   "pred_err_mid_cm": [
+    -13.9,
+    6.1
+   ],
+   "pred_err_now_cm": [
+    -0.0,
+    -0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.49,
+   "pre_v_min": 1.44,
+   "ball_speed_before": 1.12,
+   "others": [],
+   "est_err_cm": 35.1,
+   "in_swing": 0.31,
+   "dist": 13.05,
+   "dir_deg": 0.1,
+   "post_tilt_deg": 9.5,
+   "post_yaw_deg": 16.2,
+   "double_ratio": 0.0015,
+   "double_max_s": 0.006,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": false,
+    "no_double": true
+   },
+   "ok": false,
+   "scene": 4,
+   "seed": 5,
+   "b0": [
+    13.76,
+    -3.81
+   ],
+   "aim": [
+    5.67,
+    -0.46
+   ],
+   "v_end": 0.94
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.68,
+   "commit_t": 2.78,
+   "v_cmd": 1.4,
+   "e_lat_commit_cm": -1.8,
+   "ball_dist_commit": 6.98,
+   "pred_err_mid_cm": [
+    -24.1,
+    -3.7
+   ],
+   "pred_err_now_cm": [
+    -0.2,
+    0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 5.04,
+   "pre_v_min": 1.42,
+   "ball_speed_before": 0.61,
+   "others": [],
+   "est_err_cm": 23.3,
+   "in_swing": 0.32,
+   "dist": 11.99,
+   "dir_deg": -1.5,
+   "post_tilt_deg": 10.3,
+   "post_yaw_deg": 6.5,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 5,
+   "seed": 5,
+   "b0": [
+    14.91,
+    2.34
+   ],
+   "aim": [
+    6.61,
+    -0.55
+   ],
+   "v_end": 0.41
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.53,
+   "commit_t": 2.78,
+   "v_cmd": 1.24,
+   "e_lat_commit_cm": -3.7,
+   "ball_dist_commit": 6.31,
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 5.01,
+   "pre_v_min": 1.26,
+   "ball_speed_before": 0.48,
+   "others": [],
+   "est_err_cm": 23.3,
+   "in_swing": 0.23,
+   "dist": 6.63,
+   "dir_deg": 0.3,
+   "post_tilt_deg": 10.5,
+   "post_yaw_deg": 7.3,
+   "double_ratio": 0.0047,
+   "double_max_s": 0.012,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 6,
+   "seed": 5,
+   "b0": [
+    14.12,
+    -1.45
+   ],
+   "aim": [
+    6.12,
+    -1.0
+   ],
+   "v_end": 0.56
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.54,
+   "commit_t": 2.24,
+   "v_cmd": 1.02,
+   "e_lat_commit_cm": -20.5,
+   "ball_dist_commit": 6.59,
+   "pred_err_mid_cm": [
+    -17.5,
+    10.4
+   ],
+   "pred_err_now_cm": [
+    0.0,
+    -0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.51,
+   "pre_v_min": 1.05,
+   "ball_speed_before": 0.87,
+   "others": [],
+   "est_err_cm": 30.5,
+   "in_swing": 0.4,
+   "dist": 14.59,
+   "dir_deg": -0.2,
+   "post_tilt_deg": 9.8,
+   "post_yaw_deg": 9.4,
+   "double_ratio": 0.0018,
+   "double_max_s": 0.01,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 7,
+   "seed": 5,
+   "b0": [
+    12.23,
+    -1.76
+   ],
+   "aim": [
+    4.97,
+    0.61
+   ],
+   "v_end": 0.96
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.53,
+   "commit_t": 2.24,
+   "v_cmd": 1.15,
+   "e_lat_commit_cm": -12.5,
+   "ball_dist_commit": 6.92,
+   "pred_err_mid_cm": [
+    -11.6,
+    5.4
+   ],
+   "pred_err_now_cm": [
+    -0.1,
+    0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.48,
+   "pre_v_min": 1.22,
+   "ball_speed_before": 0.88,
+   "others": [],
+   "est_err_cm": 31.7,
+   "in_swing": 0.29,
+   "dist": 11.0,
+   "dir_deg": -1.2,
+   "post_tilt_deg": 12.3,
+   "post_yaw_deg": 11.1,
+   "double_ratio": 0.0033,
+   "double_max_s": 0.008,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 8,
+   "seed": 5,
+   "b0": [
+    12.72,
+    -0.61
+   ],
+   "aim": [
+    5.35,
+    0.6
+   ],
+   "v_end": 1.04
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.56,
+   "commit_t": 2.24,
+   "v_cmd": 1.13,
+   "e_lat_commit_cm": -3.5,
+   "ball_dist_commit": 6.93,
+   "pred_err_mid_cm": [
+    -19.6,
+    9.5
+   ],
+   "pred_err_now_cm": [
+    0.0,
+    -0.0
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.5,
+   "pre_v_min": 1.2,
+   "ball_speed_before": 0.9,
+   "others": [],
+   "est_err_cm": 30.6,
+   "in_swing": 0.35,
+   "dist": 12.8,
+   "dir_deg": -0.5,
+   "post_tilt_deg": 10.3,
+   "post_yaw_deg": 10.2,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 9,
+   "seed": 5,
+   "b0": [
+    12.29,
+    -3.15
+   ],
+   "aim": [
+    5.52,
+    0.01
+   ],
+   "v_end": 1.15
+  }
+ ],
+ "summary": {
+  "n": 10,
+  "ok": 6,
+  "foot": 9,
+  "running": 10,
+  "ball": 9,
+  "stable": 8,
+  "no_double": 10,
+  "dir_mean": 1.1,
+  "dir_std": 4.6
+ }
+}

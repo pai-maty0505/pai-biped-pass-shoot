@@ -1,0 +1,113 @@
+{
+ "results": [
+  {
+   "passer": {
+    "role": "pass",
+    "side": "right",
+    "wait_why": {
+     "dv": 9,
+     "ok": 6,
+     "lat": 16,
+     "close": 147
+    },
+    "fell": false,
+    "touched": "right_foot_link",
+    "mode": "run",
+    "touch_t": 4.05,
+    "pre_v_min": 0.58,
+    "ball_speed_before": 0.0,
+    "others": [],
+    "post_tilt_deg": 6.9,
+    "post_yaw_deg": 6.3,
+    "double_ratio": 0.0,
+    "double_max_s": 0.0,
+    "touch_pos": [
+     2.66,
+     0.52
+    ],
+    "checks": {
+     "foot": true,
+     "running": false,
+     "stable": true,
+     "no_double": true
+    }
+   },
+   "receiver": {
+    "role": "shoot",
+    "side": "left",
+    "fell": true,
+    "touched": null,
+    "mode": "wait",
+    "checks": {
+     "foot": false,
+     "running": false,
+     "stable": false,
+     "no_double": true
+    }
+   },
+   "pass_speed": 2.36,
+   "pass_dir_deg": -10.0,
+   "pass_from": [
+    2.66,
+    0.52
+   ],
+   "min_gap": 3.74,
+   "goal": false,
+   "p_side": "right",
+   "r_side": "left",
+   "checks": {
+    "pass_foot": true,
+    "pass_running": false,
+    "pass_stable": true,
+    "pass_no_double": true,
+    "pass_reached": false,
+    "shot_foot": false,
+    "shot_running": false,
+    "shot_stable": false,
+    "shot_no_double": true,
+    "goal": false,
+    "no_collision": true
+   },
+   "ok": false,
+   "scene": 0,
+   "seed": 3,
+   "mirror": false,
+   "scn": {
+    "p0": [
+     0.0,
+     2.09
+    ],
+    "p_yaw": -0.5326522456333359,
+    "r0": [
+     1.47,
+     -2.09
+    ],
+    "ball": [
+     2.66,
+     0.52
+    ],
+    "goal": {
+     "x": 13.376514568961596,
+     "y": 0.0
+    },
+    "sep": 4.171298334287249,
+    "pass_dist_est": 5.13
+   }
+  }
+ ],
+ "summary": {
+  "n": 1,
+  "ok": 0,
+  "pass_foot": 1,
+  "pass_running": 0,
+  "pass_stable": 1,
+  "pass_no_double": 1,
+  "pass_reached": 0,
+  "shot_foot": 0,
+  "shot_running": 0,
+  "shot_stable": 0,
+  "shot_no_double": 1,
+  "goal": 0,
+  "no_collision": 1
+ }
+}

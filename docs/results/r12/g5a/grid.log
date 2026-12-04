@@ -1,0 +1,11 @@
+lat near {"出し手右・受け手左": "5/8", "出し手左・受け手右": "4/8"} {'pass_running': 2, 'shot_running': 4, 'goal': 7, 'pass_reached': 4, 'shot_foot': 4, 'shot_stable': 1}
+lat mid {"出し手右・受け手左": "8/8", "出し手左・受け手右": "7/8"} {'shot_running': 1}
+lat far {"出し手右・受け手左": "7/8", "出し手左・受け手右": "7/8"} {'pass_reached': 2, 'shot_foot': 2, 'shot_running': 2, 'shot_stable': 1, 'goal': 2}
+diag far {"出し手右・受け手左": "7/8", "出し手左・受け手右": "6/8"} {'shot_running': 3}
+| パス | 近い 3〜5 m | 中 5〜7 m | 遠い 7〜10 m | 計 |
+|---|---|---|---|---|
+| スルーパス | — | — | — | 0/0 |
+| 斜め前 | — | — | 13/16（右足 7/8・左足 6/8） | 13/16 |
+| 横パス | 9/16（右足 5/8・左足 4/8） | 15/16（右足 8/8・左足 7/8） | 14/16（右足 7/8・左足 7/8） | 38/48 |
+
+全体 51/64（80 %）  失敗の判定 {'shot_running': 10, 'goal': 9, 'pass_reached': 6, 'shot_foot': 6, 'pass_running': 2, 'shot_stable': 2}

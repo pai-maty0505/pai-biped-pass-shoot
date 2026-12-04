@@ -1,0 +1,412 @@
+{
+ "results": [
+  {
+   "passer": {
+    "role": "pass",
+    "side": "right",
+    "commit_t": 1.68,
+    "v_cmd": 0.03,
+    "e_lat_commit_cm": 4.4,
+    "fell": false,
+    "touched": "right_foot_link",
+    "mode": "after",
+    "touch_t": 3.94,
+    "pre_v_min": -0.3,
+    "ball_speed_before": 0.0,
+    "others": [],
+    "post_tilt_deg": 12.9,
+    "post_yaw_deg": 6.0,
+    "double_ratio": 0.0,
+    "double_max_s": 0.0,
+    "touch_pos": [
+     2.81,
+     4.96
+    ],
+    "touch_yaw_deg": -41.9,
+    "checks": {
+     "foot": true,
+     "running": true,
+     "stable": true,
+     "no_double": true
+    }
+   },
+   "receiver": {
+    "role": "shoot",
+    "side": "left",
+    "wait_why": {
+     "none": 24,
+     "lead": 115,
+     "ok": 1
+    },
+    "commit_t": 4.46,
+    "v_cmd": 1.08,
+    "e_lat_commit_cm": -2.4,
+    "kf_vx_end": 1.19,
+    "fell": false,
+    "touched": "b_left_foot_link",
+    "mode": "after",
+    "touch_t": 6.73,
+    "pre_v_min": 1.12,
+    "ball_speed_before": 1.74,
+    "others": [],
+    "post_tilt_deg": 6.4,
+    "post_yaw_deg": 3.7,
+    "double_ratio": 0.0,
+    "double_max_s": 0.0,
+    "touch_pos": [
+     8.22,
+     -0.03
+    ],
+    "touch_yaw_deg": 1.0,
+    "checks": {
+     "foot": true,
+     "running": true,
+     "stable": true,
+     "no_double": true
+    }
+   },
+   "recv_d_seen": 5.1,
+   "recv_far": true,
+   "plan_ang": 41.7,
+   "plan_v0": 3.49,
+   "plan_v_end": 1.7,
+   "plan_T": 2.78,
+   "plan_D": 7.23,
+   "plan_M": [
+    8.21,
+    0.16
+   ],
+   "vt_cmd": 3.64,
+   "plan_t": 1.68,
+   "ball_after": [
+    [
+     0.06,
+     3.49,
+     0.22,
+     0.11
+    ],
+    [
+     0.26,
+     3.36,
+     0.91,
+     0.11
+    ],
+    [
+     0.46,
+     3.23,
+     1.57,
+     0.11
+    ],
+    [
+     0.66,
+     3.11,
+     2.2,
+     0.11
+    ],
+    [
+     0.86,
+     2.98,
+     2.81,
+     0.11
+    ],
+    [
+     1.06,
+     2.85,
+     3.4,
+     0.11
+    ],
+    [
+     1.26,
+     2.72,
+     3.95,
+     0.11
+    ],
+    [
+     1.46,
+     2.59,
+     4.48,
+     0.11
+    ],
+    [
+     1.66,
+     2.46,
+     4.99,
+     0.11
+    ],
+    [
+     1.86,
+     2.33,
+     5.47,
+     0.11
+    ],
+    [
+     2.06,
+     2.21,
+     5.92,
+     0.11
+    ],
+    [
+     2.26,
+     2.08,
+     6.35,
+     0.11
+    ],
+    [
+     2.46,
+     1.95,
+     6.76,
+     0.11
+    ],
+    [
+     2.66,
+     1.82,
+     7.13,
+     0.11
+    ],
+    [
+     2.86,
+     10.04,
+     7.87,
+     0.11
+    ],
+    [
+     3.06,
+     9.91,
+     9.48,
+     0.11
+    ],
+    [
+     3.26,
+     9.78,
+     11.19,
+     0.11
+    ],
+    [
+     3.46,
+     9.65,
+     12.95,
+     0.11
+    ],
+    [
+     3.66,
+     9.52,
+     14.73,
+     0.11
+    ],
+    [
+     3.86,
+     9.4,
+     16.52,
+     0.11
+    ],
+    [
+     4.06,
+     0.27,
+     17.58,
+     0.11
+    ],
+    [
+     4.26,
+     0.0,
+     17.59,
+     0.11
+    ],
+    [
+     4.46,
+     0.0,
+     17.59,
+     0.11
+    ],
+    [
+     4.66,
+     0.0,
+     17.59,
+     0.11
+    ],
+    [
+     4.86,
+     0.0,
+     17.59,
+     0.11
+    ]
+   ],
+   "told": {
+    "dir_deg": -44.7,
+    "v0": 3.5
+   },
+   "pass_speed": 3.43,
+   "pass_dir_deg": -42.7,
+   "pass_from": [
+    2.81,
+    4.96
+   ],
+   "pre_touch": {
+    "t": 6.72,
+    "rel_ball": [
+     0.278,
+     0.207
+    ],
+    "rel_pred": [
+     0.239,
+     0.194
+    ],
+    "k_frac": 0.35,
+    "ball_v": 1.74
+   },
+   "fit": {
+    "err": 0.207,
+    "along": 0.086,
+    "lat": -0.188,
+    "v": 10.08,
+    "v_plan": 1.7,
+    "t_shift": -0.052,
+    "early": true
+   },
+   "pass_dist": 7.37,
+   "shot_speed": 10.08,
+   "shot_dir_err": 0.9,
+   "shot_goal_dist": 10.71,
+   "shot_in_swing": true,
+   "at_mid": {
+    "t": 6.78,
+    "rel_ball": [
+     0.69,
+     0.17
+    ],
+    "ball_v": 10.05,
+    "plan_tm": 6.77,
+    "rec_x": 8.01,
+    "plan_M": [
+     8.21,
+     0.16
+    ],
+    "rec_v_cmd": 1.08,
+    "v_r_plan": 1.27,
+    "rec_v_mean": 1.28
+   },
+   "min_gap": 5.22,
+   "goal": true,
+   "goal_t": 1.15,
+   "goal_y": 0.18,
+   "p_side": "right",
+   "r_side": "left",
+   "checks": {
+    "pass_foot": true,
+    "pass_running": true,
+    "pass_stable": true,
+    "pass_no_double": true,
+    "pass_reached": true,
+    "shot_foot": true,
+    "shot_running": true,
+    "shot_stable": true,
+    "shot_no_double": true,
+    "goal": true,
+    "no_collision": true
+   },
+   "ok": true,
+   "scene": 2,
+   "seed": 9,
+   "mirror": false,
+   "scn": {
+    "real": true,
+    "adapt": true,
+    "p0": [
+     2.65,
+     5.24
+    ],
+    "p_yaw": -0.7099703308711771,
+    "r0": [
+     0.0,
+     0.0
+    ],
+    "ball": [
+     2.8,
+     4.96
+    ],
+    "goal": {
+     "x": 19.000786016744286,
+     "y": 0.0
+    },
+    "pass_dist": 8.82,
+    "est": {
+     "s": 4.96,
+     "xK": 2.8,
+     "D": 8.82,
+     "v0": 3.69,
+     "ang": 35.1
+    }
+   }
+  }
+ ],
+ "summary": {
+  "n": 1,
+  "ok": 1,
+  "pass_foot": 1,
+  "pass_running": 1,
+  "pass_stable": 1,
+  "pass_no_double": 1,
+  "pass_reached": 1,
+  "shot_foot": 1,
+  "shot_running": 1,
+  "shot_stable": 1,
+  "shot_no_double": 1,
+  "goal": 1,
+  "no_collision": 1
+ },
+ "settings": {
+  "argv": [
+   "scripts/pass_play.py",
+   "--real",
+   "--adapt",
+   "--pass_name",
+   "pass12",
+   "--name",
+   "recv8",
+   "--params",
+   "params.pkl",
+   "--random",
+   "6",
+   "--seed",
+   "9",
+   "--only",
+   "2",
+   "--video",
+   "--out",
+   "/home/maty/code/biped-pass-shoot/out/media_tmp/ok_back_far_R"
+  ],
+  "env": {
+   "ADAPT_ANG": "30,60",
+   "ADAPT_D": "7,10",
+   "ADAPT_S": "1.5,8.0",
+   "ADAPT_T_MIN_PLAN": "1.9",
+   "ADAPT_XK": "-2.0,9.0",
+   "CLOSE_SHOTS": "/home/maty/code/biped-pass-shoot/out/media_tmp/ok_back_far_R/close",
+   "PASS_HEAD_BIAS": "4.0",
+   "PASS_HEAD_BIAS_VT": "1.0",
+   "PASS_STAND": "1",
+   "PASS_STAND_K": "1.5",
+   "PASS_STAND_LAT": "0.05",
+   "PASS_STAND_VY": "0.1",
+   "PASS_STAND_WAIT": "0.6",
+   "PASS_STRONG_K": "1.0",
+   "PASS_TOL": "0.1",
+   "PASS_V0_ALL": "2.2,6.6",
+   "PASS_V0_PLAN": "1.8,6.6",
+   "PASS_VT_A": "0.74",
+   "PASS_VT_B": "0.547",
+   "PASS_VT_CLIP": "1.5,6.5",
+   "PASS_VT_TABLE": "1.80:1.85,2.07:2.15,2.22:2.29,2.43:2.47,2.54:2.74,3.17:3.34,3.76:3.89,4.09:4.16,4.54:4.54",
+   "PASS_WEAK_BIAS": "-3.84",
+   "PASS_WEAK_BIAS_VT": "3.19",
+   "PASS_WEAK_OUT": "0.10",
+   "PASS_WEAK_VT": "3.1",
+   "PLAY_LAT_RATE": "0.6",
+   "RECV_DV": "0.6",
+   "RECV_FAR_NAME": "recv5",
+   "RECV_KF_VX": "0.25",
+   "RECV_LEAD": "0.8",
+   "RECV_RUN_WIN": "30"
+  },
+  "git": "6698417（変更あり）"
+ }
+}

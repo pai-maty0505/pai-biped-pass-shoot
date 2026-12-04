@@ -1,0 +1,8 @@
+.venv/
+.venv
+out/
+__pycache__/
+MUJOCO_LOG.TXT
+logs/
+models/*/params_*.pkl
+data/

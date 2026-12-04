@@ -1,0 +1,126 @@
+{
+ "results": [
+  {
+   "side": "right",
+   "roll_speed": 3.38,
+   "wait_why": {
+    "far": 4,
+    "lead": 29,
+    "dv": 3,
+    "ok": 1
+   },
+   "commit_t": 2.24,
+   "v_cmd": 1.42,
+   "e_lat_commit_cm": -27.9,
+   "ball_dist_commit": 5.27,
+   "fit_err_p_cm": [
+    -0.3,
+    0.3
+   ],
+   "fit_err_v": [
+    0.01,
+    0.004
+   ],
+   "ball_v_commit": 2.44,
+   "rel_start_cm": [
+    50.2,
+    -14.1
+   ],
+   "over_run_cm": 48.1,
+   "pred_shift_cm": 0.8,
+   "v_commit_now": 1.62,
+   "t_commit_start": 2.14,
+   "v_start_now": 1.61,
+   "pred_err_mid_cm": [
+    -0.7,
+    1.4
+   ],
+   "pred_err_now_cm": [
+    -0.0,
+    -0.2
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.54,
+   "pre_v_min": 1.54,
+   "ball_speed_before": 0.69,
+   "others": [],
+   "est_err_cm": 40.0,
+   "in_swing": 0.47,
+   "rel_touch_cm": [
+    23.4,
+    -16.3
+   ],
+   "dist": 11.21,
+   "dir_deg": 4.6,
+   "post_tilt_deg": 8.8,
+   "post_yaw_deg": 3.7,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 9.66,
+   "goal_t": 1.66,
+   "goal_y": 2.43,
+   "goal_z": 0.12,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 0,
+   "seed": 40,
+   "b0": [
+    6.77,
+    -6.71
+   ],
+   "aim": [
+    6.19,
+    0.39
+   ],
+   "v_end": 0.78,
+   "goal_x": 15.84,
+   "come_deg": -85.3
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.4,
+   "wait_why": {
+    "lead": 14,
+    "lat": 22,
+    "close": 61,
+    "none": 262
+   },
+   "fell": true,
+   "touched": null,
+   "ok": false,
+   "why": "当たらない",
+   "scene": 2,
+   "seed": 40,
+   "b0": [
+    5.69,
+    -8.16
+   ],
+   "aim": [
+    4.13,
+    -0.9
+   ],
+   "v_end": 0.54,
+   "goal_x": 10.04,
+   "come_deg": -77.8
+  }
+ ],
+ "summary": {
+  "n": 2,
+  "ok": 1,
+  "foot": 1,
+  "running": 1,
+  "ball": 1,
+  "stable": 1,
+  "no_double": 1,
+  "left": "0/0",
+  "right": "1/2"
+ }
+}

@@ -1,0 +1,851 @@
+{
+ "results": [
+  {
+   "side": "left",
+   "roll_speed": 3.48,
+   "wait_why": {
+    "none": 2,
+    "far": 2,
+    "lead": 18,
+    "ok": 1
+   },
+   "commit_t": 1.96,
+   "v_cmd": 1.55,
+   "e_lat_commit_cm": -17.4,
+   "ball_dist_commit": 6.92,
+   "fit_err_p_cm": [
+    0.0,
+    -0.3
+   ],
+   "fit_err_v": [
+    0.014,
+    -0.003
+   ],
+   "ball_v_commit": 2.76,
+   "rel_start_cm": [
+    60.0,
+    17.5
+   ],
+   "over_run_cm": 44.0,
+   "pred_shift_cm": 1.5,
+   "v_commit_now": 1.53,
+   "t_commit_start": 2.16,
+   "v_start_now": 1.8,
+   "pred_err_mid_cm": [
+    -1.2,
+    -2.1
+   ],
+   "pred_err_now_cm": [
+    0.1,
+    0.3
+   ],
+   "fell": false,
+   "touched": "left_foot_link",
+   "touch_t": 4.28,
+   "pre_v_min": 1.61,
+   "ball_speed_before": 0.99,
+   "others": [],
+   "est_err_cm": 41.1,
+   "in_swing": 0.53,
+   "rel_touch_cm": [
+    30.3,
+    18.0
+   ],
+   "dist": 5.25,
+   "dir_deg": 1.4,
+   "post_tilt_deg": 8.7,
+   "post_yaw_deg": 2.9,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 4.41,
+   "goal_t": 0.64,
+   "goal_y": 0.6,
+   "goal_z": 0.14,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 0,
+   "seed": 37,
+   "b0": [
+    7.28,
+    7.6
+   ],
+   "aim": [
+    6.11,
+    0.32
+   ],
+   "v_end": 0.96,
+   "goal_x": 10.53,
+   "come_deg": 80.9
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.49,
+   "wait_why": {
+    "far": 4,
+    "lead": 4,
+    "lat": 6,
+    "ok": 1
+   },
+   "commit_t": 1.8,
+   "v_cmd": 1.27,
+   "e_lat_commit_cm": 62.7,
+   "ball_dist_commit": 7.73,
+   "fit_err_p_cm": [
+    -0.1,
+    0.3
+   ],
+   "fit_err_v": [
+    0.004,
+    0.003
+   ],
+   "ball_v_commit": 2.89,
+   "rel_start_cm": [
+    53.4,
+    -18.9
+   ],
+   "over_run_cm": 38.5,
+   "pred_shift_cm": 2.6,
+   "v_commit_now": 1.45,
+   "t_commit_start": 2.04,
+   "v_start_now": 1.57,
+   "pred_err_mid_cm": [
+    -1.8,
+    0.6
+   ],
+   "pred_err_now_cm": [
+    0.2,
+    -0.2
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 3.99,
+   "pre_v_min": 1.39,
+   "ball_speed_before": 1.21,
+   "others": [],
+   "est_err_cm": 41.7,
+   "in_swing": 0.5,
+   "rel_touch_cm": [
+    27.7,
+    -20.5
+   ],
+   "dist": 9.11,
+   "dir_deg": -0.5,
+   "post_tilt_deg": 8.8,
+   "post_yaw_deg": 2.0,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 8.01,
+   "goal_t": 1.21,
+   "goal_y": -1.67,
+   "goal_z": 0.14,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 1,
+   "seed": 37,
+   "b0": [
+    9.77,
+    -6.14
+   ],
+   "aim": [
+    4.73,
+    -0.74
+   ],
+   "v_end": 0.96,
+   "goal_x": 12.98,
+   "come_deg": -47.0
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.69,
+   "wait_why": {
+    "lead": 8,
+    "lat": 8,
+    "ok": 1
+   },
+   "commit_t": 1.84,
+   "v_cmd": 1.0,
+   "e_lat_commit_cm": 69.3,
+   "ball_dist_commit": 6.25,
+   "fit_err_p_cm": [
+    -2.0,
+    -0.5
+   ],
+   "fit_err_v": [
+    -0.048,
+    -0.021
+   ],
+   "ball_v_commit": 3.05,
+   "rel_start_cm": [
+    50.8,
+    -17.9
+   ],
+   "over_run_cm": 24.1,
+   "pred_shift_cm": -4.6,
+   "v_commit_now": 1.19,
+   "t_commit_start": 2.0,
+   "v_start_now": 1.34,
+   "pred_err_mid_cm": [
+    6.9,
+    -10.9
+   ],
+   "pred_err_now_cm": [
+    0.1,
+    -0.4
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.0,
+   "pre_v_min": 0.94,
+   "ball_speed_before": 1.41,
+   "others": [],
+   "est_err_cm": 56.4,
+   "in_swing": 0.53,
+   "rel_touch_cm": [
+    27.1,
+    -19.0
+   ],
+   "dist": 8.39,
+   "dir_deg": -3.1,
+   "post_tilt_deg": 9.1,
+   "post_yaw_deg": 1.7,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 7.03,
+   "goal_t": 1.1,
+   "goal_y": -2.45,
+   "goal_z": 0.23,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 2,
+   "seed": 37,
+   "b0": [
+    4.26,
+    -8.64
+   ],
+   "aim": [
+    4.2,
+    -0.38
+   ],
+   "v_end": 1.01,
+   "goal_x": 11.23,
+   "come_deg": -89.6
+  },
+  {
+   "side": "left",
+   "roll_speed": 3.52,
+   "wait_why": {
+    "none": 2,
+    "lat": 6,
+    "lead": 4,
+    "ok": 3
+   },
+   "commit_t": 1.8,
+   "v_cmd": 1.11,
+   "e_lat_commit_cm": -38.3,
+   "ball_dist_commit": 5.98,
+   "fit_err_p_cm": [
+    0.1,
+    -0.2
+   ],
+   "fit_err_v": [
+    0.008,
+    -0.004
+   ],
+   "ball_v_commit": 2.92,
+   "rel_start_cm": [
+    55.8,
+    17.4
+   ],
+   "over_run_cm": 25.6,
+   "pred_shift_cm": 1.6,
+   "v_commit_now": 1.36,
+   "t_commit_start": 1.76,
+   "v_start_now": 1.51,
+   "pred_err_mid_cm": [
+    -1.3,
+    -1.0
+   ],
+   "pred_err_now_cm": [
+    0.3,
+    0.4
+   ],
+   "fell": false,
+   "touched": "left_foot_link",
+   "touch_t": 3.72,
+   "pre_v_min": 1.07,
+   "ball_speed_before": 1.45,
+   "others": [],
+   "est_err_cm": 50.3,
+   "in_swing": 0.51,
+   "rel_touch_cm": [
+    29.2,
+    22.7
+   ],
+   "dist": 4.37,
+   "dir_deg": 0.5,
+   "post_tilt_deg": 7.2,
+   "post_yaw_deg": 4.5,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 3.89,
+   "goal_t": 0.54,
+   "goal_y": 0.9,
+   "goal_z": 0.24,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 3,
+   "seed": 37,
+   "b0": [
+    5.87,
+    7.1
+   ],
+   "aim": [
+    4.02,
+    -0.34
+   ],
+   "v_end": 0.84,
+   "goal_x": 8.14,
+   "come_deg": 76.0
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.48,
+   "wait_why": {
+    "lat": 18,
+    "ok": 9,
+    "dv": 4
+   },
+   "commit_t": 2.12,
+   "v_cmd": 0.92,
+   "e_lat_commit_cm": -69.5,
+   "ball_dist_commit": 3.97,
+   "fit_err_p_cm": [
+    -0.5,
+    0.1
+   ],
+   "fit_err_v": [
+    -0.002,
+    -0.002
+   ],
+   "ball_v_commit": 2.64,
+   "rel_start_cm": [
+    34.7,
+    -18.4
+   ],
+   "over_run_cm": 28.7,
+   "pred_shift_cm": -0.2,
+   "v_commit_now": 1.02,
+   "t_commit_start": 1.72,
+   "v_start_now": 1.25,
+   "pred_err_mid_cm": [
+    0.0,
+    -1.1
+   ],
+   "pred_err_now_cm": [
+    -0.0,
+    -0.3
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 3.97,
+   "pre_v_min": 0.98,
+   "ball_speed_before": 1.23,
+   "others": [],
+   "est_err_cm": 62.9,
+   "in_swing": 0.42,
+   "rel_touch_cm": [
+    16.4,
+    -23.4
+   ],
+   "dist": 8.05,
+   "dir_deg": -3.5,
+   "post_tilt_deg": 8.3,
+   "post_yaw_deg": 1.4,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 6.44,
+   "goal_t": 1.31,
+   "goal_y": 3.16,
+   "goal_z": 0.11,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 4,
+   "seed": 37,
+   "b0": [
+    5.46,
+    -6.24
+   ],
+   "aim": [
+    4.05,
+    0.69
+   ],
+   "v_end": 1.17,
+   "goal_x": 10.51,
+   "come_deg": -78.5
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.31,
+   "wait_why": {
+    "far": 8,
+    "lead": 15,
+    "dv": 13,
+    "ok": 1
+   },
+   "commit_t": 2.24,
+   "v_cmd": 1.27,
+   "e_lat_commit_cm": -35.0,
+   "ball_dist_commit": 6.3,
+   "fit_err_p_cm": [
+    -0.1,
+    0.3
+   ],
+   "fit_err_v": [
+    0.001,
+    -0.001
+   ],
+   "ball_v_commit": 2.38,
+   "rel_start_cm": [
+    48.0,
+    -15.2
+   ],
+   "over_run_cm": 42.7,
+   "pred_shift_cm": 1.0,
+   "v_commit_now": 1.54,
+   "t_commit_start": 2.14,
+   "v_start_now": 1.51,
+   "pred_err_mid_cm": [
+    -0.4,
+    0.4
+   ],
+   "pred_err_now_cm": [
+    0.1,
+    -0.1
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.53,
+   "pre_v_min": 1.37,
+   "ball_speed_before": 0.63,
+   "others": [],
+   "est_err_cm": 32.1,
+   "in_swing": 0.45,
+   "rel_touch_cm": [
+    24.1,
+    -18.6
+   ],
+   "dist": 9.9,
+   "dir_deg": 4.4,
+   "post_tilt_deg": 9.4,
+   "post_yaw_deg": 3.7,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 8.39,
+   "goal_t": 1.37,
+   "goal_y": 2.64,
+   "goal_z": 0.21,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 5,
+   "seed": 37,
+   "b0": [
+    10.62,
+    -4.45
+   ],
+   "aim": [
+    5.66,
+    0.58
+   ],
+   "v_end": 0.5,
+   "goal_x": 14.11,
+   "come_deg": -45.4
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.47,
+   "wait_why": {
+    "far": 8,
+    "lead": 28,
+    "ok": 1
+   },
+   "commit_t": 2.24,
+   "v_cmd": 1.39,
+   "e_lat_commit_cm": 4.1,
+   "ball_dist_commit": 6.32,
+   "fit_err_p_cm": [
+    -0.2,
+    0.3
+   ],
+   "fit_err_v": [
+    -0.001,
+    -0.0
+   ],
+   "ball_v_commit": 2.54,
+   "rel_start_cm": [
+    54.7,
+    -13.3
+   ],
+   "over_run_cm": 43.7,
+   "pred_shift_cm": 0.7,
+   "v_commit_now": 1.54,
+   "t_commit_start": 2.14,
+   "v_start_now": 1.57,
+   "pred_err_mid_cm": [
+    -0.5,
+    0.7
+   ],
+   "pred_err_now_cm": [
+    -0.1,
+    0.3
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.54,
+   "pre_v_min": 1.49,
+   "ball_speed_before": 0.78,
+   "others": [],
+   "est_err_cm": 34.2,
+   "in_swing": 0.48,
+   "rel_touch_cm": [
+    27.1,
+    -17.8
+   ],
+   "dist": 7.42,
+   "dir_deg": -1.9,
+   "post_tilt_deg": 8.2,
+   "post_yaw_deg": 3.8,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 6.2,
+   "goal_t": 1.0,
+   "goal_y": -1.22,
+   "goal_z": 0.16,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 6,
+   "seed": 37,
+   "b0": [
+    7.7,
+    -8.03
+   ],
+   "aim": [
+    6.15,
+    -0.78
+   ],
+   "v_end": 0.88,
+   "goal_x": 12.33,
+   "come_deg": -78.0
+  },
+  {
+   "side": "left",
+   "roll_speed": 3.62,
+   "wait_why": {
+    "dv_lat": 5,
+    "lat": 7,
+    "lead": 10,
+    "ok": 1
+   },
+   "commit_t": 1.96,
+   "v_cmd": 1.04,
+   "e_lat_commit_cm": -39.1,
+   "ball_dist_commit": 6.39,
+   "fit_err_p_cm": [
+    -0.1,
+    -0.3
+   ],
+   "fit_err_v": [
+    -0.005,
+    -0.001
+   ],
+   "ball_v_commit": 2.9,
+   "rel_start_cm": [
+    47.5,
+    15.0
+   ],
+   "over_run_cm": 32.6,
+   "pred_shift_cm": 0.5,
+   "v_commit_now": 1.31,
+   "t_commit_start": 2.16,
+   "v_start_now": 1.33,
+   "pred_err_mid_cm": [
+    -0.2,
+    0.8
+   ],
+   "pred_err_now_cm": [
+    0.1,
+    0.3
+   ],
+   "fell": false,
+   "touched": "left_foot_link",
+   "touch_t": 4.26,
+   "pre_v_min": 1.03,
+   "ball_speed_before": 1.14,
+   "others": [],
+   "est_err_cm": 49.3,
+   "in_swing": 0.48,
+   "rel_touch_cm": [
+    26.8,
+    19.2
+   ],
+   "dist": 8.06,
+   "dir_deg": 0.7,
+   "post_tilt_deg": 8.5,
+   "post_yaw_deg": 1.8,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 6.89,
+   "goal_t": 1.12,
+   "goal_y": 1.14,
+   "goal_z": 0.11,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 7,
+   "seed": 37,
+   "b0": [
+    5.72,
+    8.28
+   ],
+   "aim": [
+    4.66,
+    0.27
+   ],
+   "v_end": 0.89,
+   "goal_x": 11.59,
+   "come_deg": 82.4
+  },
+  {
+   "side": "right",
+   "roll_speed": 3.44,
+   "wait_why": {
+    "lead": 8,
+    "lat": 15,
+    "dv_lat": 2,
+    "ok": 1
+   },
+   "commit_t": 2.02,
+   "v_cmd": 1.41,
+   "e_lat_commit_cm": 69.7,
+   "ball_dist_commit": 6.94,
+   "fit_err_p_cm": [
+    -0.3,
+    0.1
+   ],
+   "fit_err_v": [
+    0.01,
+    -0.001
+   ],
+   "ball_v_commit": 2.66,
+   "rel_start_cm": [
+    64.2,
+    -17.0
+   ],
+   "over_run_cm": 27.8,
+   "pred_shift_cm": 1.2,
+   "v_commit_now": 1.28,
+   "t_commit_start": 1.82,
+   "v_start_now": 1.74,
+   "pred_err_mid_cm": [
+    -0.6,
+    0.8
+   ],
+   "pred_err_now_cm": [
+    0.2,
+    -0.2
+   ],
+   "fell": false,
+   "touched": "right_foot_link",
+   "touch_t": 4.01,
+   "pre_v_min": 1.47,
+   "ball_speed_before": 1.15,
+   "others": [],
+   "est_err_cm": 36.2,
+   "in_swing": 0.55,
+   "rel_touch_cm": [
+    34.9,
+    -16.0
+   ],
+   "dist": 7.03,
+   "dir_deg": -5.7,
+   "post_tilt_deg": 8.6,
+   "post_yaw_deg": 3.1,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 5.67,
+   "goal_t": 0.83,
+   "goal_y": -2.73,
+   "goal_z": 0.17,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 8,
+   "seed": 37,
+   "b0": [
+    8.98,
+    -7.17
+   ],
+   "aim": [
+    4.85,
+    -0.9
+   ],
+   "v_end": 0.63,
+   "goal_x": 10.85,
+   "come_deg": -56.6
+  },
+  {
+   "side": "left",
+   "roll_speed": 3.68,
+   "wait_why": {
+    "far": 4,
+    "lead": 18,
+    "ok": 1
+   },
+   "commit_t": 1.96,
+   "v_cmd": 1.66,
+   "e_lat_commit_cm": -15.9,
+   "ball_dist_commit": 7.11,
+   "fit_err_p_cm": [
+    0.2,
+    -0.6
+   ],
+   "fit_err_v": [
+    0.015,
+    -0.011
+   ],
+   "ball_v_commit": 2.96,
+   "rel_start_cm": [
+    62.8,
+    10.9
+   ],
+   "over_run_cm": 46.8,
+   "pred_shift_cm": 1.5,
+   "v_commit_now": 1.57,
+   "t_commit_start": 2.16,
+   "v_start_now": 1.99,
+   "pred_err_mid_cm": [
+    -2.6,
+    -3.4
+   ],
+   "pred_err_now_cm": [
+    -1.1,
+    -2.6
+   ],
+   "fell": false,
+   "touched": "left_foot_link",
+   "touch_t": 4.29,
+   "pre_v_min": 1.81,
+   "ball_speed_before": 1.18,
+   "others": [],
+   "est_err_cm": 34.8,
+   "in_swing": 0.56,
+   "rel_touch_cm": [
+    28.1,
+    16.4
+   ],
+   "dist": 6.55,
+   "dir_deg": -0.8,
+   "post_tilt_deg": 8.3,
+   "post_yaw_deg": 1.7,
+   "double_ratio": 0.0,
+   "double_max_s": 0.0,
+   "goal": true,
+   "shot_dist": 5.67,
+   "goal_t": 0.75,
+   "goal_y": 0.38,
+   "goal_z": 0.13,
+   "checks": {
+    "foot": true,
+    "running": true,
+    "ball": true,
+    "stable": true,
+    "no_double": true
+   },
+   "ok": true,
+   "scene": 9,
+   "seed": 37,
+   "b0": [
+    6.61,
+    8.36
+   ],
+   "aim": [
+    6.43,
+    0.14
+   ],
+   "v_end": 1.03,
+   "goal_x": 12.11,
+   "come_deg": 88.8
+  }
+ ],
+ "summary": {
+  "n": 10,
+  "ok": 10,
+  "foot": 10,
+  "running": 10,
+  "ball": 10,
+  "stable": 10,
+  "no_double": 10,
+  "left": "4/4",
+  "right": "6/6"
+ }
+}
